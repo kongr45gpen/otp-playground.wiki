@@ -33,3 +33,6 @@ $'h,#;>%;co #$!=o5"31co%>(-;o2*-$<ct?)-&=t'(/';:.2;o.:/a;" ;?)&*<'ga)!+t?)-o'1*7
 1 :&8a<=:82m
 9#5/(%&=t% * $;=
 ```
+
+# Hashing
+* https://cryptii.com/pipes/hash-function
